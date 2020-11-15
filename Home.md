@@ -12,7 +12,7 @@
 
 * [POST] `/user/signup` - 회원가입
 * [POST] `/user/signin` - 로그인
-* [GET] `/user/:uid` - 마이 페이지 정보 조회
+* [GET] `/user` - 마이 페이지 정보 조회
 
 ### 아티클 (Article)
 
