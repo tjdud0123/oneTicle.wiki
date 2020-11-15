@@ -1,6 +1,6 @@
 📬 Welcome to the oneCle wiki! 📮
 
-# ✔️ BaseURL = ""
+# ✔️ BaseURL = "3.22.173.242:3000"
 
 ** uid : userId<br>
 ** aid : articleId<br>
