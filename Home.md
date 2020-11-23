@@ -17,7 +17,7 @@
 ### 아티클 (Article)
 
 * [GET] `/article/today` - 오늘의 아티클 받아보기
-* [POST] `/article/:aid` - 아티클 저장
+* [POST] `/article/save/:aid` - 아티클 저장
 * [POST] `/article/like/:aid` - 아티클 좋아요
 * [DELETE] `/article/like/:aid` - 아티클 좋아요 취소
 
