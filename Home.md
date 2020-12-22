@@ -25,7 +25,7 @@
 ### 노트 (Note)
 
 * [POST] `/note/:aid` - 노트 추가
-* [PUT] `/note/:nid` - 노트 내용 수정
+* [PUT] `/note/:aid` - 노트 내용 수정
 
 
 ### 내 기록 (History)
